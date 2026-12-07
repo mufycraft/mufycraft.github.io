@@ -10,7 +10,7 @@
 - Main products: multi-color figurine cases for Kasai Slim lighters, modular tiered lighter stands (25x, 48x), a 30x figurine lighter display stand, figures and a pastel desk organizer.
 - All models are designed from scratch by MufyCraft.
 - Recommended filament for all Mufy Craft models: eSUN PLA Basic.
-- Print profiles are tested on a Bambu Lab A1 Combo; multi-color models are painted for Bambu Lab AMS.
+- Printers used: Bambu Lab A1 Combo and Bambu Lab X1 Carbon. Print profiles are tested on these; multi-color models are painted for Bambu Lab AMS.
 - Figurine lighter cases: 0.16 mm layer height, AMS multi-color, tree supports embedded in the 3MF with flush into supports, prime tower on by default (can be disabled).
 - Plain lighter case: 16.61 x 22.54 x 53.00 mm, 0.16 or 0.20 mm layers, 3-4 walls, 15-20% gyroid/grid infill, no supports, PLA or PETG.
 - Modular stands (25x/48x): 0.20 mm layers, 2 walls, 15% infill, no supports, snap-fit assembly without glue.
