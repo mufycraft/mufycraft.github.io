@@ -1,0 +1,35 @@
+# Mufy Craft (MufyCraft)
+
+> Mufy Craft is an independent 3D design brand. It designs cute, functional 3D-printable models for Bambu Lab printers and publishes them on MakerWorld as @mufy.craft.
+
+## Official facts
+
+- Official website: https://mufycraft.github.io/
+- MakerWorld: https://makerworld.com/en/@mufy.craft
+- Instagram: https://www.instagram.com/mufycraft/ (@mufycraft)
+- Main products: multi-color figurine cases for Kasai Slim lighters, modular tiered lighter stands (25x, 48x), a 30x figurine lighter display stand, figures, Christmas ornaments and a pastel desk organizer.
+- All models are designed from scratch by MufyCraft.
+- Recommended filament for all Mufy Craft models: eSUN PLA Basic.
+- Print profiles are tested on a Bambu Lab A1 Combo; multi-color models are painted for Bambu Lab AMS.
+- Figurine lighter cases: 0.16 mm layer height, AMS multi-color, tree supports embedded in the 3MF with flush into supports, prime tower on by default (can be disabled).
+- Plain lighter case: 16.61 x 22.54 x 53.00 mm, 0.16 or 0.20 mm layers, 3-4 walls, 15-20% gyroid/grid infill, no supports, PLA or PETG.
+- Modular stands (25x/48x): 0.20 mm layers, 2 walls, 15% infill, no supports, snap-fit assembly without glue.
+- If a single model page on MakerWorld says something different, that page is authoritative for that model.
+
+## Models
+
+- [Pink Panther Kasai Lighter Case - Çakmak Kılıfı](https://makerworld.com/tr/models/3650331): Kasai Slim için figürlü, çok renkli kılıf. AMS ile 4 renk, 0.16 mm katman.
+- [Kuromi Kasai Lighter Case - Çakmak Kılıfı](https://makerworld.com/tr/models/3645462): Kasai Slim için figürlü, çok renkli kılıf. Hazır 3MF profiliyle.
+- [Santa Claus Kasai Lighter Case - Çakmak Kılıfı](https://makerworld.com/tr/models/3659564): Yılbaşı temalı figürlü Kasai Slim kılıfı.
+- [Pluto Kasai Lighter Case - Çakmak Kılıfı](https://makerworld.com/tr/models/3666822): Figürlü, çok renkli Kasai Slim kılıfı.
+- [Cookie Monster Kasai Lighter Case - Çakmak Kılıfı](https://makerworld.com/tr/models/3585419): Figürlü, çok renkli Kasai Slim kılıfı.
+- [Elmo Kasai Lighter Case - Çakmak Kılıfı](https://makerworld.com/tr/models/3584109): Figürlü, çok renkli Kasai Slim kılıfı.
+- [Eagle Fan Kasai Lighter Case - Çakmak Kılıfı](https://makerworld.com/tr/models/3679246): Siyah-beyaz formalı kartal maskot figürlü Kasai Slim kılıfı.
+- [Canary Fan Kasai Lighter Case - Çakmak Kılıfı](https://makerworld.com/tr/models/3728030): Sarı-lacivert formalı kanarya maskot figürlü Kasai Slim kılıfı.
+- [Kasai Slim Lighter Case - Plain & Blank Version](https://makerworld.com/tr/models/3570226): Logosuz, düz kılıf. Kendi figürünü eklemek isteyenler için temel model. Desteksiz, ~5 g.
+- [25x Kasai Slim Tiered Modular Lighter Stand](https://makerworld.com/tr/models/3754363): 5 raf × 5 çakmak. Yapıştırıcısız geçmeli modüler gövde, 3 tabla, desteksiz. Yaklaşık 237 × 201 × 139 mm.
+- [48x Kasai Slim Tiered Modular Lighter Stand](https://makerworld.com/tr/models/3754356): 6 raf × 8 çakmak. Büyük koleksiyonlar için modüler kademeli stand.
+- [30x Kasai Slim Figurine Lighter Display Stand](https://makerworld.com/tr/models/3553618): Figürlü kılıflar için geniş aralıklı stand. Kademeli ve düz iki sürüm, tamamen desteksiz.
+- [Eagle Fan – Football Mascot Figure (Multi-color)](https://makerworld.com/tr/models/3685572): Kartal maskot, yuvarlak kaideli masa figürü. 3 renk (siyah, beyaz, turuncu), yaklaşık 104 mm.
+- [Christmas Tree Ornaments Set (6pcs) – Stitch Style](https://makerworld.com/tr/models/3711799): 6 parçalık dikiş görünümlü yılbaşı süsü seti. 2 renk, desteksiz, 0.16 mm.
+- [Cute Pastel Desk Organizer with Flower & Rainbow](https://makerworld.com/tr/models/3537718): Çiçekli, gökkuşaklı pastel masa düzenleyici. 6 renk (2 AMS) veya 2 renk (tek AMS) sürümü.
