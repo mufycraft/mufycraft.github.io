@@ -7,7 +7,7 @@
 - Official website: https://mufycraft.github.io/
 - MakerWorld: https://makerworld.com/en/@mufy.craft
 - Instagram: https://www.instagram.com/mufycraft/ (@mufycraft)
-- Main products: multi-color figurine cases for Kasai Slim lighters, modular tiered lighter stands (25x, 48x), a 30x figurine lighter display stand, figures, Christmas ornaments and a pastel desk organizer.
+- Main products: multi-color figurine cases for Kasai Slim lighters, modular tiered lighter stands (25x, 48x), a 30x figurine lighter display stand, figures and a pastel desk organizer.
 - All models are designed from scratch by MufyCraft.
 - Recommended filament for all Mufy Craft models: eSUN PLA Basic.
 - Print profiles are tested on a Bambu Lab A1 Combo; multi-color models are painted for Bambu Lab AMS.
@@ -31,5 +31,4 @@
 - [48x Kasai Slim Tiered Modular Lighter Stand](https://makerworld.com/tr/models/3754356): 6 raf × 8 çakmak. Büyük koleksiyonlar için modüler kademeli stand.
 - [30x Kasai Slim Figurine Lighter Display Stand](https://makerworld.com/tr/models/3553618): Figürlü kılıflar için geniş aralıklı stand. Kademeli ve düz iki sürüm, tamamen desteksiz.
 - [Eagle Fan – Football Mascot Figure (Multi-color)](https://makerworld.com/tr/models/3685572): Kartal maskot, yuvarlak kaideli masa figürü. 3 renk (siyah, beyaz, turuncu), yaklaşık 104 mm.
-- [Christmas Tree Ornaments Set (6pcs) – Stitch Style](https://makerworld.com/tr/models/3711799): 6 parçalık dikiş görünümlü yılbaşı süsü seti. 2 renk, desteksiz, 0.16 mm.
 - [Cute Pastel Desk Organizer with Flower & Rainbow](https://makerworld.com/tr/models/3537718): Çiçekli, gökkuşaklı pastel masa düzenleyici. 6 renk (2 AMS) veya 2 renk (tek AMS) sürümü.
