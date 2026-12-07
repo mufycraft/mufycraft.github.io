@@ -18,7 +18,7 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -355,21 +355,21 @@
   </script>
   <style>
     :root {
-      --cream:#FFFBEF; --paper:#FFFFFF; --brown:#5E4128; --brown-2:#8A6A4E;
-      --pink:#EFA9B5; --pink-soft:#FBE3E7; --yellow:#F6D97A; --sage:#BFDCC2; --sage-soft:#E4F1E5;
-      --sand:#E3C7A6; --lilac:#C9B6E8; --lilac-soft:#EFE8FA; --line:#EADFCB;
+      --cream:#FBF7FF; --paper:#FFFFFF; --brown:#24123D; --brown-2:#5E4C78; --violet:#8B3DFF; --hot:#FF2E93;
+      --pink:#FF5FAE; --pink-soft:#FFE3F1; --yellow:#FFCC00; --sage:#00C853; --sage-soft:#DDF8E8;
+      --sand:#FFB3D9; --lilac:#B78CFF; --lilac-soft:#EFE5FF; --line:#E6DAF7;
       --r:22px;
     }
     *{box-sizing:border-box}
     img{max-width:100%;height:auto}
     html{scroll-behavior:smooth}
-    body{margin:0;background:var(--cream);color:var(--brown);font:17px/1.65 Nunito,system-ui,sans-serif}
-    h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.2;margin:0 0 .5em}
+    body{margin:0;background:var(--cream);color:var(--brown);font:17px/1.65 'Plus Jakarta Sans',system-ui,sans-serif}
+    h1,h2,h3{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:700;letter-spacing:-.02em;line-height:1.2;margin:0 0 .5em}
     a{color:inherit}
     .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
-    nav{position:sticky;top:0;z-index:5;background:rgba(255,251,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+    nav{position:sticky;top:0;z-index:5;background:rgba(251,247,255,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
     nav .wrap{display:flex;align-items:center;gap:18px;height:64px}
-    nav .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Fredoka;font-size:1.2rem}
+    nav .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:700;font-size:1.2rem}
     nav .brand img{width:40px;height:40px}
     nav .links{margin-left:auto;display:flex;gap:18px;font-weight:600;font-size:.95rem}
     nav .links a{text-decoration:none;opacity:.8} nav .links a:hover{opacity:1}
@@ -378,46 +378,47 @@
     .hero{padding:56px 0 40px}
     .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
     .hero h1{font-size:clamp(2.1rem,4.6vw,3.4rem)}
-    .hero h1 .m{color:#E28A9B} .hero h1 .u{color:#D9AE2F} .hero h1 .f{color:#7FB487} .hero h1 .y{color:#C49A6C}
+    .hero h1 .hl{background:linear-gradient(90deg,var(--violet),var(--hot));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero{background:radial-gradient(900px 500px at 85% 10%,#F1E4FF 0%,transparent 60%),radial-gradient(700px 400px at 0% 100%,#FFE6F3 0%,transparent 60%)}
     .lead{font-size:1.15rem;color:var(--brown-2);max-width:34em}
     .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-    .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--brown)}
-    .btn.primary{background:var(--brown);color:var(--cream)}
+    .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--violet);color:var(--violet)}
+    .btn.primary{background:linear-gradient(90deg,var(--violet),var(--hot));color:#fff;border-color:transparent;box-shadow:0 8px 20px rgba(139,61,255,.3)}
     .btn:hover{transform:translateY(-1px)}
     .hero .photo{position:relative}
-    .hero .photo img.studio{width:100%;border-radius:32px;border:6px solid #fff;box-shadow:0 18px 40px rgba(94,65,40,.18)}
-    .hero .photo img.badge{position:absolute;width:28%;left:-22px;bottom:-22px;filter:drop-shadow(0 8px 16px rgba(94,65,40,.2))}
+    .hero .photo img.studio{width:100%;border-radius:32px;border:6px solid #fff;box-shadow:0 18px 40px rgba(98,40,180,.18)}
+    .hero .photo img.badge{position:absolute;width:28%;left:-22px;bottom:-22px;filter:drop-shadow(0 8px 16px rgba(98,40,180,.2))}
     @media (max-width:860px){.hero .wrap{grid-template-columns:1fr} .hero .photo{max-width:420px;margin:10px auto 30px}}
 
     .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:34px 0 0}
     .fact{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
-    .fact b{display:block;font-family:Fredoka;font-size:1.05rem}
+    .fact b{display:block;font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:700;font-size:1.05rem}
     .fact span{font-size:.88rem;color:var(--brown-2)}
     @media (max-width:760px){.facts{grid-template-columns:1fr 1fr}}
 
     section{padding:56px 0}
     section.alt{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
     .kicker{display:inline-block;font-weight:700;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;padding:4px 12px;border-radius:999px;margin-bottom:12px}
-    .k-pink{background:var(--pink-soft)} .k-sage{background:var(--sage-soft)} .k-lilac{background:var(--lilac-soft)} .k-yellow{background:#FCF0C6}
+    .k-pink{background:var(--pink-soft)} .k-sage{background:var(--sage-soft)} .k-lilac{background:var(--lilac-soft)} .k-yellow{background:#FFF3BF}
     h2{font-size:clamp(1.7rem,3vw,2.3rem)}
     .sub{color:var(--brown-2);max-width:46em;margin-top:-4px}
     h3.group{font-size:1.3rem;margin:38px 0 16px;display:flex;align-items:center;gap:10px}
-    h3.group::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--pink)}
-    h3.group.g2::before{background:var(--sage)} h3.group.g3::before{background:var(--yellow)}
+    h3.group::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--hot)}
+    h3.group.g2::before{background:var(--violet)} h3.group.g3::before{background:var(--yellow)}
 
     .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
     .card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:transform .15s, box-shadow .15s}
-    .card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(94,65,40,.12)}
+    .card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(98,40,180,.12)}
     .card a{text-decoration:none;display:flex;flex-direction:column;height:100%}
     .thumb{aspect-ratio:1/1;background:linear-gradient(135deg,var(--pink-soft),var(--lilac-soft))}
     .thumb img{width:100%;height:100%;object-fit:cover;display:block}
-    .thumb.noimg{background:url(assets/logo.png) center/60% no-repeat,linear-gradient(135deg,var(--pink-soft),var(--sage-soft))}
+    .thumb.noimg{background:url(assets/logo.png) center/60% no-repeat,linear-gradient(135deg,var(--pink-soft),var(--lilac-soft))}
     .card-body{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
     .card h3{font-size:1rem;margin-bottom:6px}
     .card p{font-size:.9rem;color:var(--brown-2);margin:0 0 10px}
     .tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
     .tag{font-size:.75rem;font-weight:700;background:var(--cream);border:1px solid var(--line);padding:2px 9px;border-radius:999px}
-    .go{margin-top:auto;font-weight:700;font-size:.88rem;color:#C26F82}
+    .go{margin-top:auto;font-weight:700;font-size:.88rem;color:var(--hot)}
 
     .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center}
     .about img{width:100%;border-radius:28px}
@@ -427,22 +428,23 @@
     .set{background:var(--cream);border:1px solid var(--line);border-radius:var(--r);padding:22px}
     .set h3{font-size:1.15rem}
     .set dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:.93rem}
-    .set dt{font-weight:700} .set dd{margin:0;color:var(--brown-2)}
+    .set dt{font-weight:700;color:var(--violet)} .set dd{margin:0;color:var(--brown-2)}
     .filament{display:flex;gap:18px;align-items:center;background:linear-gradient(120deg,var(--pink-soft),var(--lilac-soft));border-radius:var(--r);padding:22px 26px;margin-top:24px}
     .filament .dot{flex:none;width:56px;height:56px;border-radius:50%;background:conic-gradient(var(--pink),var(--yellow),var(--sage),var(--sand),var(--lilac),var(--pink));border:5px solid #fff}
-    .filament b{font-family:Fredoka;font-size:1.25rem}
+    .filament b{font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:700;font-size:1.25rem}
     .note{font-size:.88rem;color:var(--brown-2);margin-top:14px}
 
     details{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:4px 20px;margin-bottom:10px}
     summary{cursor:pointer;font-weight:700;padding:14px 0;list-style:none}
-    summary::after{content:"+";float:right;font-family:Fredoka;font-size:1.3rem;line-height:1}
+    summary::after{content:"+";float:right;font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:700;font-size:1.3rem;line-height:1}
     details[open] summary::after{content:"–"}
     details p{margin:0 0 16px;color:var(--brown-2)}
 
     .en{background:var(--lilac-soft);border-radius:var(--r);padding:26px 28px}
+    .about a,.en a{color:var(--violet);font-weight:700}
     footer{padding:40px 0 60px;text-align:center;color:var(--brown-2);font-size:.92rem}
     footer img{width:72px;display:block;margin:0 auto 10px}
-    footer .links a{margin:0 10px;font-weight:700}
+    footer .links a{margin:0 10px;font-weight:700;color:var(--violet)}
   </style>
 </head>
 <body>
@@ -459,7 +461,7 @@
     <div class="wrap">
       <div>
         <span class="kicker k-pink">Resmi site · Official website</span>
-        <h1><span class="m">M</span><span class="u">u</span><span class="f">f</span><span class="y">y</span> Craft: sevimli ve kullanışlı 3D baskı tasarımları</h1>
+        <h1>Mufy Craft: sevimli ve kullanışlı <span class="hl">3D baskı tasarımları</span></h1>
         <p class="lead">Mufy Craft (MufyCraft), figürlü <strong>Kasai Slim çakmak kılıfları</strong>, <strong>modüler çakmak standları</strong>, figürler ve pastel masa düzenleyiciler tasarlayan bağımsız bir 3D tasarım markasıdır. Tüm modeller sıfırdan tasarlanır, Bambu Lab AMS ile çok renkli basılmak üzere hazırlanır ve MakerWorld'de <strong>@mufy.craft</strong> profilinde yayınlanır.</p>
         <div class="btns">
           <a class="btn primary" href="https://makerworld.com/tr/@mufy.craft" target="_blank" rel="noopener">MakerWorld profili →</a>
