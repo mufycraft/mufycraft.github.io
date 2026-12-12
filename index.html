@@ -258,7 +258,12 @@
               "@id": "https://mufycraft.github.io/#brand"
             }
           }
-        }
+        },
+        {"@type": "ListItem", "position": 15, "item": {"@type": "CreativeWork", "name": "Panicked Cockroach Kasai Lighter Case", "url": "https://makerworld.com/tr/models/3769598", "image": "https://makerworld.bblmw.com/makerworld/model/US95bd6b8133da63/design/c2e722f414a9a710.jpg", "description": "Panik halinde hamam böceği figürlü, 4 renkli Kasai Slim kılıfı.", "creator": {"@id": "https://mufycraft.github.io/#brand"}}},
+        {"@type": "ListItem", "position": 16, "item": {"@type": "CreativeWork", "name": "Dr. Cockroach Kasai Lighter Case", "url": "https://makerworld.com/tr/models/3795588", "image": "https://makerworld.bblmw.com/makerworld/model/US50d078d4bc5617/design/691f9b6c64d3c65f.jpg", "description": "Laboratuvar önlüklü doktor hamam böceği figürlü, 4 renkli Kasai Slim kılıfı.", "creator": {"@id": "https://mufycraft.github.io/#brand"}}},
+        {"@type": "ListItem", "position": 17, "item": {"@type": "CreativeWork", "name": "Chirpy Chick Kasai Lighter Case", "url": "https://makerworld.com/tr/models/3796533", "image": "https://makerworld.bblmw.com/makerworld/model/US905473e778775b/design/16f69dd9cd19ca79.jpg", "description": "Sarı yavru kuş figürlü, 4 renkli Kasai Slim kılıfı.", "creator": {"@id": "https://mufycraft.github.io/#brand"}}},
+        {"@type": "ListItem", "position": 18, "item": {"@type": "CreativeWork", "name": "Christmas Penguin Kasai Slim Lighter Case", "url": "https://makerworld.com/tr/models/3797165", "image": "https://makerworld.bblmw.com/makerworld/model/US56b34794a54f05/design/590d76f53f4821d1.jpg", "description": "Yılbaşı pengueni figürlü, 4 renkli Kasai Slim kılıfı.", "creator": {"@id": "https://mufycraft.github.io/#brand"}}},
+        {"@type": "ListItem", "position": 19, "item": {"@type": "CreativeWork", "name": "Christmas Ornament Set – 12 Double-Sided 70mm", "url": "https://makerworld.com/tr/models/3797858", "image": "https://makerworld.bblmw.com/makerworld/model/US22b99471f68fcb/design/f3a5669f996fe77e.jpg", "description": "12 adet çift taraflı 70 mm yılbaşı süsü seti, AMS 4 renk.", "creator": {"@id": "https://mufycraft.github.io/#brand"}}}
       ]
     },
     {
@@ -454,6 +459,17 @@
     summary::after{color:var(--hot)}
     footer{background:#FFD4E9;border-top:3px dotted var(--pink)}
     footer::before{content:"♡ ♡ ♡";display:block;color:var(--hot);letter-spacing:.5em;margin-bottom:10px}
+    /* 2026-12-13: daha geniş yerleşim, geniş ekranda kenar boşluklarını azaltır */
+    .wrap{max-width:1480px;padding:0 clamp(18px,3.5vw,48px)}
+    .hero .wrap{grid-template-columns:1.2fr .8fr;gap:clamp(28px,4vw,64px)}
+    .hero .photo{max-width:560px;justify-self:end}
+    .grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+    @media (min-width:1280px){.grid{grid-template-columns:repeat(5,1fr)}}
+    .thumb{position:relative}
+    .new{position:absolute;top:10px;left:10px;z-index:1;background:linear-gradient(90deg,var(--hot),var(--violet));color:#fff;font-weight:800;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:999px;box-shadow:0 4px 10px rgba(255,60,158,.35)}
+    .settings{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+    .about{grid-template-columns:.7fr 1.3fr}
+    .en{max-width:none}
   </style>
 </head>
 <body>
@@ -477,7 +493,7 @@
           <a class="btn" href="https://www.instagram.com/mufycraft/" target="_blank" rel="noopener">Instagram @mufycraft</a>
         </div>
         <div class="facts">
-          <div class="fact"><b>14 model</b><span>MakerWorld'de yayında</span></div>
+          <div class="fact"><b>19 model</b><span>MakerWorld'de yayında</span></div>
           <div class="fact"><b>eSUN PLA Basic</b><span>önerilen filament</span></div>
           <div class="fact"><b>A1 + X1 Carbon</b><span>kullanılan Bambu Lab yazıcılar</span></div>
           <div class="fact"><b>AMS hazır</b><span>boyanmış 3MF dosyaları</span></div>
@@ -498,6 +514,50 @@
 
       <h3 class="group">Figürlü Kasai Slim çakmak kılıfları</h3>
       <div class="grid">
+      <article class="card">
+        <a href="https://makerworld.com/tr/models/3797165" target="_blank" rel="noopener">
+          <div class="thumb"><span class="new">Yeni</span><img src="https://makerworld.bblmw.com/makerworld/model/US56b34794a54f05/design/590d76f53f4821d1.jpg" alt="Christmas Penguin Kasai Slim Lighter Case – MufyCraft 3D baskı modeli" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"></div>
+          <div class="card-body">
+            <h3>Christmas Penguin Kasai Slim Lighter Case</h3>
+            <p>Yıldızlı kırmızı şapkalı, atkılı ve elinde kalp tutan yılbaşı pengueni. Tek parça, montajsız.</p>
+            <div class="tags"><span class="tag">AMS · 4 renk</span><span class="tag">0.16 mm</span></div>
+            <span class="go">MakerWorld'de aç →</span>
+          </div>
+        </a>
+      </article>
+      <article class="card">
+        <a href="https://makerworld.com/tr/models/3796533" target="_blank" rel="noopener">
+          <div class="thumb"><span class="new">Yeni</span><img src="https://makerworld.bblmw.com/makerworld/model/US905473e778775b/design/16f69dd9cd19ca79.jpg" alt="Chirpy Chick Kasai Lighter Case – MufyCraft 3D baskı modeli" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"></div>
+          <div class="card-body">
+            <h3>Chirpy Chick Kasai Lighter Case</h3>
+            <p>Sarı yavru kuş figürlü, sevimli Kasai Slim kılıfı. Gerçek baskı fotoğraflı.</p>
+            <div class="tags"><span class="tag">AMS · 4 renk</span><span class="tag">0.16 mm</span></div>
+            <span class="go">MakerWorld'de aç →</span>
+          </div>
+        </a>
+      </article>
+      <article class="card">
+        <a href="https://makerworld.com/tr/models/3795588" target="_blank" rel="noopener">
+          <div class="thumb"><span class="new">Yeni</span><img src="https://makerworld.bblmw.com/makerworld/model/US50d078d4bc5617/design/691f9b6c64d3c65f.jpg" alt="Dr. Cockroach Kasai Lighter Case – MufyCraft 3D baskı modeli" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"></div>
+          <div class="card-body">
+            <h3>Dr. Cockroach Kasai Lighter Case</h3>
+            <p>Laboratuvar önlüklü, maskeli ve baş aynalı doktor hamam böceği. Kalın antenler, düz taban.</p>
+            <div class="tags"><span class="tag">AMS · 4 renk</span><span class="tag">~2,5 sa</span></div>
+            <span class="go">MakerWorld'de aç →</span>
+          </div>
+        </a>
+      </article>
+      <article class="card">
+        <a href="https://makerworld.com/tr/models/3769598" target="_blank" rel="noopener">
+          <div class="thumb"><img src="https://makerworld.bblmw.com/makerworld/model/US95bd6b8133da63/design/c2e722f414a9a710.jpg" alt="Panicked Cockroach Kasai Lighter Case – MufyCraft 3D baskı modeli" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"></div>
+          <div class="card-body">
+            <h3>Panicked Cockroach Kasai Lighter Case</h3>
+            <p>Elleri başında, panik halinde hamam böceği. Kahverengi, siyah, kırmızı, beyaz; ağaç destekli.</p>
+            <div class="tags"><span class="tag">AMS · 4 renk</span><span class="tag">0.16 mm</span></div>
+            <span class="go">MakerWorld'de aç →</span>
+          </div>
+        </a>
+      </article>
       <article class="card">
         <a href="https://makerworld.com/tr/models/3650331" target="_blank" rel="noopener">
           <div class="thumb"><img src="https://makerworld.bblmw.com/makerworld/model/US47f1357026e856/design/0a704ec6c0e9a6aa.jpg" alt="Pink Panther Kasai Lighter Case - Çakmak Kılıfı – MufyCraft 3D baskı modeli" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"></div>
@@ -636,8 +696,19 @@
       </article>
       </div>
 
-      <h3 class="group g3">Figürler ve masa aksesuarları</h3>
+      <h3 class="group g3">Figürler, süsler ve masa aksesuarları</h3>
       <div class="grid">
+      <article class="card">
+        <a href="https://makerworld.com/tr/models/3797858" target="_blank" rel="noopener">
+          <div class="thumb"><span class="new">Yeni</span><img src="https://makerworld.bblmw.com/makerworld/model/US22b99471f68fcb/design/f3a5669f996fe77e.jpg" alt="Christmas Ornament Set – 12 Double-Sided 70mm – MufyCraft 3D baskı modeli" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"></div>
+          <div class="card-body">
+            <h3>Christmas Ornament Set – 12 Double-Sided 70mm</h3>
+            <p>12 adet çift taraflı, 70 mm yılbaşı süsü: Noel Baba, kar taneleri, melek, penguen, geyik ve daha fazlası. Her biri ~1,6 sa, ~22 g.</p>
+            <div class="tags"><span class="tag">AMS · 4 renk</span><span class="tag">12 model</span></div>
+            <span class="go">MakerWorld'de aç →</span>
+          </div>
+        </a>
+      </article>
       <article class="card">
         <a href="https://makerworld.com/tr/models/3685572" target="_blank" rel="noopener">
           <div class="thumb"><img src="https://makerworld.bblmw.com/makerworld/model/USb5d8050f0b0e14/design/47c3be1c2a67e7d4.jpg" alt="Eagle Fan – Football Mascot Figure (Multi-color) – MufyCraft 3D baskı modeli" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"></div>
@@ -801,7 +872,7 @@
   <footer>
     <img src="assets/logo.png?v=3" alt="Mufy Craft" width="72" height="72" loading="lazy">
     <div class="links"><a href="https://makerworld.com/tr/@mufy.craft" target="_blank" rel="noopener">MakerWorld</a><a href="https://www.instagram.com/mufycraft/" target="_blank" rel="noopener">Instagram</a></div>
-    <p>© 2026 Mufy Craft · Son güncelleme: 2026-12-07</p>
+    <p>© 2026 Mufy Craft · Son güncelleme: 2026-12-13</p>
   </footer>
 </body>
 </html>
