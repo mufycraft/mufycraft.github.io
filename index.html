@@ -470,6 +470,20 @@
     .settings{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
     .about{grid-template-columns:.7fr 1.3fr}
     .en{max-width:none}
+    /* Kapaklar 4:3 tam görünür, masaüstünde daha kompakt */
+    .thumb{aspect-ratio:4/3}
+    .card .new{top:auto;left:auto;right:12px;bottom:-11px}
+    .card h3{padding-top:4px}
+    @media (min-width:861px){
+      html{font-size:14px} body{font-size:15px}
+      .wrap{max-width:1240px}
+      .hero .photo{max-width:400px;margin-left:auto;margin-right:auto}
+      .card-body{padding:12px 14px 14px}
+      .grid{gap:16px}
+      .hero h1{font-size:clamp(2.2rem,3.1vw,3.1rem)}
+    }
+    @media (max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+    @media (max-width:560px){.grid{grid-template-columns:repeat(2,1fr);gap:12px} .card p{display:none} .card-body{padding:12px}}
   </style>
 </head>
 <body>
