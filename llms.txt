@@ -8,7 +8,7 @@
 - MakerWorld: https://makerworld.com/en/@mufy.craft
 - Instagram: https://www.instagram.com/mufycraft/ (@mufycraft)
 - Patreon (commercial license to sell prints): https://www.patreon.com/MufyCraft. Commercial License $5/month; Commercial + Priority Request $12/month (adds 1 priority design request per month). Files stay on MakerWorld; credit "Design by MufyCraft".
-- Main products: multi-color figurine cases for Kasai Slim lighters, modular tiered lighter stands (25x, 48x), a 30x figurine lighter display stand, and figures.
+- Main products: multi-color figurine cases for Kasai Slim lighters, modular tiered lighter stands (25x, 48x) and a 30x figurine lighter display stand.
 - All models are designed from scratch by MufyCraft.
 - Recommended filament for all Mufy Craft models: eSUN PLA Basic.
 - Printers used: Bambu Lab A1 Combo and Bambu Lab X1 Carbon. Print profiles are tested on these; multi-color models are painted for Bambu Lab AMS.
@@ -40,7 +40,6 @@
 - [25x Kasai Slim Tiered Modular Lighter Stand](https://makerworld.com/tr/models/3754363): 5 raf × 5 çakmak. Yapıştırıcısız geçmeli modüler gövde, 3 tabla, desteksiz. Yaklaşık 237 × 201 × 139 mm.
 - [48x Kasai Slim Tiered Modular Lighter Stand](https://makerworld.com/tr/models/3754356): 6 raf × 8 çakmak. Büyük koleksiyonlar için modüler kademeli stand.
 - [30x Kasai Slim Figurine Lighter Display Stand](https://makerworld.com/tr/models/3553618): Figürlü kılıflar için geniş aralıklı stand. Kademeli ve düz iki sürüm, tamamen desteksiz.
-- [Eagle Fan – Football Mascot Figure (Multi-color)](https://makerworld.com/tr/models/3685572): Kartal maskot, yuvarlak kaideli masa figürü. 3 renk (siyah, beyaz, turuncu), yaklaşık 104 mm.
 - [Customizable Kasai Slim Lighter Display Rack](https://makerworld.com/tr/models/3850123): Ölçüsü ayarlanabilen geçmeli katlı raf, 1–48 yuva. Yapıştırıcısız, desteksiz.
 - [Customizable Kasai Slim Flat Lighter Display Stand](https://makerworld.com/tr/models/3851445): Ölçüsü ayarlanabilen tek parça düz stand, 1–42 yuva. Montajsız, desteksiz.
 - [Bull Fan Lighter Case – Kasai Slim](https://makerworld.com/tr/models/3897022): Sarı-mavi formalı taraftar boğa figürlü, 4 renkli Kasai Slim kılıfı.
